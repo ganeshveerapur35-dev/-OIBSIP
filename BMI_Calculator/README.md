@@ -1,4 +1,4 @@
-# 🧮 BMI Calculator
+# 🧮 BMI Calculator (Python)
 
 > Developed during my internship at Oasis Infobyte
 

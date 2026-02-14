@@ -1,4 +1,4 @@
-# 🎙️ Python Voice Assistant
+# 🎙️ Voice Assistant ( Python)
 
 > Developed during my internship at Oasis Infobyte
 
